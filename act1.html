@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning</title>
+
+    <style>
+        .box {
+            width: 120px;
+            height: 120px;
+            color: lightgray;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            border: 1px solid;
+        }
+
+        .parent {
+            position: relative;
+            height: 200px;
+            border: 2px dotted red;
+            margin-top: 50px;
+        }
+
+        .absolute{
+            position:absolute;
+            transform: translate(-50%, -50%);
+            top:50%;
+            left:50%;
+        } 
+
+        .relative {
+            position: relative;
+            left:50px;
+            top:50px;
+            background-color: blue;
+        }
+
+        .spacer{
+            height:2000px;
+            width: 5000px;
+        }
+        div.fixed {
+            background-color: lightgreen;
+            height: 50px;
+            width: 100px;
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 20x;
+            border: 2px solid green;
+        }
+
+        div.sticky{
+            background-color: lightpink;
+            position: sticky;
+            top: 100px;
+            padding: 20px;
+            height: 50px;
+            max-width: fit-content;
+            border: 3px solid;
+        }
+
+
+    </style>
+
+
+
+</head>
+
+
+<body>
+
+    <h1>CSS Positioning</h1>
+
+    <div class="box static"> Static </div>
+
+    <div class="fixed">Fixed Position</div>
+
+    <div class="box relative">Relative</div>
+
+    <!-- Absolute POsition -->
+    <div class="parent">
+        <div class="box absolute">Absolute</div>
+    </div>
+
+
+    <div class="spacer"></div>
+
+    <div class="sticky">I will stick to somewhere near the top</div>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere tenetur aliquam nisi. Nisi voluptates atque sequi molestias soluta et fugiat ab perferendis provident quisquam quod ducimus recusandae molestiae commodi deserunt facilis est corporis eveniet sit voluptatum, cum iure autem. Sunt tenetur soluta reiciendis, sequi amet cupiditate, nisi inventore veritatis est nostrum ipsum quo enim debitis unde perferendis maxime at fugit optio non magni esse doloribus. Voluptatum ratione nam voluptate exercitationem molestiae nobis repellat dignissimos ex, alias consequatur quibusdam provident eaque cupiditate quaerat explicabo pariatur tempora reiciendis natus nisi soluta ducimus, quos molestias porro? Ad sunt sit expedita? Iste accusantium recusandae est. Accusantium harum aut voluptas, unde accusamus a eaque exercitationem maxime atque, sapiente distinctio impedit omnis voluptatem voluptates laboriosam nobis repellat voluptate illum. Vero a voluptatibus autem recusandae laboriosam porro veritatis id atque, eum inventore harum ratione rem assumenda quisquam nemo nostrum error magnam reiciendis consequuntur? Sapiente incidunt delectus porro quis corrupti quo sunt, praesentium laboriosam neque distinctio recusandae quod dolorum et eos quaerat eveniet maxime! Labore esse minus hic repellat excepturi? Magnam explicabo saepe nostrum expedita animi cumque eligendi quidem facilis, recusandae delectus laboriosam repellendus. Amet nihil omnis officiis laudantium ad ex esse optio vero tenetur libero itaque eum, dolorem sunt repellat quia nesciunt. Consectetur beatae provident molestiae iste incidunt recusandae inventore, ipsa iusto quo facere tempora est aut, atque quam ex quidem laudantium corrupti repudiandae soluta officiis. Labore, corporis nesciunt ullam doloremque unde repudiandae corrupti pariatur magni voluptate recusandae cum et distinctio placeat perferendis ratione, vel nihil natus optio laudantium id sint iure cupiditate. Eius, rerum ex quis nisi dolor ipsa? In cupiditate ea, non et perspiciatis at voluptas eos optio aliquam suscipit. Veniam quam iste quidem minima doloribus perferendis est, necessitatibus impedit itaque provident optio autem magnam quae consectetur, vitae porro blanditiis repudiandae voluptate officiis. Minima, magnam?</p>
+
+    <div class="spacer"></div>
+
+</body>
+
+</html>
